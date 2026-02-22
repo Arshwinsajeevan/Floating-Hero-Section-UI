@@ -64,7 +64,7 @@ export default function Home() {
             }}
             className="max-w-xl"
           >
-            <h1 className="text-[2.75rem] sm:text-5xl lg:text-[3.5rem] xl:text-6xl leading-[1.12] tracking-tight font-light text-slate-400 dark:text-slate-500">
+            <h1 className="text-[2.75rem] sm:text-5xl lg:text-[3.5rem] xl:text-6xl leading-[1.12] tracking-tight font-light text-slate-500 dark:text-slate-500">
               A single platform to{" "}
               <span className="font-bold text-slate-700 dark:text-slate-200">
                 manage
